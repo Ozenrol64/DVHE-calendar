@@ -4,5 +4,9 @@ services:
     restart: unless-stopped
     env_file:
       - .env
-    ports:
-      - "100.69.251.41:3030:3000"
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true
