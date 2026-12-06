@@ -10,4 +10,4 @@ COPY main.ts ./main.ts
 USER node
 EXPOSE 3000
 
-CMD ["node", "index.ts"]
+CMD ["node", "main.ts"]
