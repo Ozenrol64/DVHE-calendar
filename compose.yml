@@ -1,0 +1,8 @@
+services:
+  dvhe-ical:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "100.69.251.41:3030:3000"
